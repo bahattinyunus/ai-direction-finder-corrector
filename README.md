@@ -79,3 +79,7 @@ Dashboard üzerinden **"RETRAIN AI"** butonuna basarak modeli güncel parametrel
   <b>TEKNOFEST 2026 İnsansız Sistemler Grubu</b><br>
   <i>"Hassasiyet Tesadüf Değildir."</i>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
